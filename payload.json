@@ -1,0 +1,38 @@
+{
+  "order": {
+    "internalReference": "29",
+    "language": "en",
+    "paymentMethod": "bankwire",
+    "carriers": [
+      {
+        "name": "DHL"
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "country": "LV",
+      "postcode": "LV-1015",
+      "town": "Riga",
+      "address": "Test Street 1",
+      "phone": "123456789",
+      "email": "test@example.com"
+    },
+    "invoiceAddress": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "country": "LV",
+      "postcode": "LV-1015",
+      "town": "Riga",
+      "address": "Test Street 1",
+      "phone": "123456789",
+      "email": "test@example.com"
+    },
+    "products": [
+      {
+        "reference": "H3525132",
+        "quantity": 1
+      }
+    ]
+  }
+}

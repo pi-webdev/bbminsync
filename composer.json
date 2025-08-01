@@ -1,0 +1,22 @@
+{
+    "name": "piunoff/bbminsync",
+    "description": "BigBuy Minimal Sync module for PrestaShop",
+    "authors": [
+        {
+            "name": "Deniss Piunovs",
+            "email": "piunoff.eu@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.2.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bbminsync\\": "src/"
+        }
+    },
+    "config": {
+        "prepend-autoloader": false
+    },
+    "type": "prestashop-module"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>bbminsync</name>
+    <displayName><![CDATA[BigBuy Minimal Sync]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Imports categories and products from BigBuy API and sends orders to BigBuy.]]></description>
+    <author><![CDATA[Deniss Pi]]></author>
+    <tab><![CDATA[migration_tools]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>
